@@ -1,0 +1,9 @@
+
+img {
+    height: auto; /* mantem proporcao da imagem */
+    width: 35%; /* define largura */
+    max-width: 400px; /* limita tamanho maximo */
+    display: block; /*permite centralizacao */
+    max-width: 20px auto; /* centralizacao a imagem */ 
+    border: 10px; /* bordas arredondadas */
+}
